@@ -1,0 +1,116 @@
+*,*::before,*::after{
+    box-sizing: border-box;
+}
+
+:root{
+    --cream:#FFF8E7;
+    --gold:	#C9A96E;
+}
+
+body{
+    margin:0;
+    line-height: 1.5;
+    height:100vh;
+    font-family: "Nunito Sans", sans-serif;
+    background-image:
+  linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)),
+  url("./images/bakery3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+    color: var(--cream);
+    
+}
+img{
+    display:block;
+    max-width: 100%;
+}
+button,input,textarea,select{
+
+    font:inherit;
+    color:inherit;
+}
+
+button{
+    border:0;
+    background-color: transparent;
+
+}
+
+
+header{
+    font-family: "Lora", serif;   
+    font-weight: 700;
+    background-color: transparent;
+    padding: 20px;
+    letter-spacing: 0.1rem;
+}
+#logo{
+font-size:30px;
+font-style: italic;
+font-weight: 300;
+
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    gap:1rem;
+
+}
+
+#nav-buttons{
+    display:flex;
+gap: 1.5rem;
+}
+
+
+#nav-buttons button {
+  cursor: pointer;
+  letter-spacing: 0.1rem;
+}
+
+#nav-buttons button:hover {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+
+#content{
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    height:100%;
+    padding-top: 7%;
+}
+#content> h1{
+    font-family: "Lora", serif;   
+    font-weight: 600;
+    font-size: clamp(2.5rem, 8vw, 4rem);
+    font-style: italic;
+}
+
+#content> p{
+  padding-bottom: 50px;
+  text-decoration: underline;
+  text-underline-offset: 50px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: rgba(255, 248, 231, 0.3);
+}
+
+.additionalInfo{
+    display:flex;
+    width:50%;
+    justify-content: center;
+    align-items: center;
+    gap: 75px;
+}
+
+.subSection >h4{
+    color:var(--gold);
+    
+}
